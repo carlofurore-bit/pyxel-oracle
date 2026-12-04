@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.env
+.env.*
+configs/model_config.yaml
+data/
+manga_projects/
+movie_projects/
+*.log

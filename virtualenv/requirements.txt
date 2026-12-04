@@ -1,0 +1,16 @@
+# ── Virtual Environment module dependencies ──────────────────────────────────
+# Add these to your existing requirements.txt / pyproject.toml
+
+# LLM providers (you only need the ones you plan to use)
+openai>=1.30.0            # GPT-4o-mini, GPT-4o
+google-genai>=1.0.0      # Gemini 2.0 Flash, Gemini 2.5 Pro
+
+# File parsing (optional — graceful fallback if not installed)
+pdfplumber>=0.10          # PDF text extraction
+python-docx>=1.1          # DOCX text extraction
+openpyxl>=3.1             # XLSX text extraction
+
+# Already in your project (listed for completeness)
+fastapi
+pydantic>=2.0
+uvicorn
