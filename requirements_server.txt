@@ -10,3 +10,4 @@ pyyaml==6.0.2
 json-repair==0.30.0
 matplotlib==3.9.0
 numpy==2.1.0
+stripe
