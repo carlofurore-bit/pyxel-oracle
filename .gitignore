@@ -10,3 +10,25 @@ data/
 manga_projects/
 movie_projects/
 *.log
+
+# Local account data, recordings, drafts and credentials
+.envrc
+*.local.yaml
+*.local.json
+*.pem
+*.key
+**/memory/
+**/transcripts/
+**/recordings/
+**/voice_samples/
+**/voice_profiles/
+**/uploads/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.webm
+*.mp4
+*.sqlite*
+*.db
